@@ -1740,7 +1740,7 @@ const regalo = {
     buscar("despedida").textContent = celebrando ? despedida : "";
     buscar("nombre").textContent = celebrando ? firma : "";
     const lineas = celebrando ? parrafos : [
-      "Te escribí una carta para que la leas en el primer minuto del año. Vuelve a tocar el sobre cuando den las doce."
+      "Te hice una cartita para que la leas empezando el año, vuelve a tocar el sobre a las doce"
     ];
     buscar("parrafos").replaceChildren(...lineas.map(texto => {
       const p = document.createElement("p");
